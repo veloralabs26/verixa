@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.turbo/
+
+# Data / local state (SQLite + local Qdrant are runtime artifacts, not source)
+*.db
+*.sqlite3
+qdrant_local/
+.verixa-data/
+
+# Logs
+*.log
+server.log
+dev.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Build outputs / archives
+*.zip
+shots/

@@ -1,0 +1,134 @@
+{
+  "nav": {
+    "brand": "VERIXA",
+    "tagline": "AI Readiness Assessment",
+    "overview": "Overview",
+    "pipeline": "Pipeline",
+    "matrix": "Matrix",
+    "corpus": "Corpus",
+    "gaps": "Gap Register",
+    "scenarios": "Scenarios",
+    "system": "Wearable Seizure Forecasting System",
+    "workspace": "KSA · Health"
+  },
+  "common": {
+    "loading": "Loading…",
+    "error": "Something went wrong loading this data.",
+    "score": "Score",
+    "band": "Band",
+    "weight": "Weight",
+    "coverage": "Coverage",
+    "documents": "Documents",
+    "close": "Close",
+    "viewSource": "View source",
+    "page": "Page",
+    "section": "Section",
+    "authority": "Authority",
+    "confidence": "Confidence",
+    "language": "Language",
+    "foundation": "Foundation",
+    "finetuned": "Fine-tuned",
+    "mode": "Model",
+    "filter": "Filter",
+    "all": "All",
+    "bandLabel": {
+      "not_ready": "Not ready",
+      "conditional": "Conditional",
+      "ready_with_controls": "Ready with controls",
+      "ready": "Ready"
+    }
+  },
+  "status": {
+    "met": "Met",
+    "partial": "Partial",
+    "unmet": "Unmet",
+    "unknown": "Unknown",
+    "na": "N/A"
+  },
+  "severity": {
+    "blocking": "Blocking",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "gapType": {
+    "standards": "Standards Gap",
+    "policy": "Policy Gap",
+    "implementation": "Implementation Gap"
+  },
+  "overview": {
+    "title": "Readiness Overview",
+    "subtitle": "AI readiness assessment for the wearable seizure forecasting system against ITU, SFDA, SDAIA and NDMO frameworks.",
+    "readinessBand": "Readiness Band",
+    "blockingGaps": "Blocking Gaps",
+    "evidenceCoverage": "Evidence Coverage",
+    "corpusDocs": "Corpus Documents",
+    "overrideTitle": "Band override applied",
+    "overrideBefore": "Computed band before override",
+    "goToMatrix": "Open readiness matrix",
+    "goToPipeline": "Inspect the pipeline",
+    "goToGaps": "Review gap register",
+    "goToCorpus": "Browse corpus",
+    "quickLinks": "Explore",
+    "statusDistribution": "Status distribution across all cells"
+  },
+  "pipeline": {
+    "title": "ML Pipeline — Y.3172",
+    "subtitle": "Seven-node architectural pipeline per ITU-T Recommendation Y.3172, with orchestration and sandbox context.",
+    "orchestrator": "Orchestrator (MLFO)",
+    "orchestratorDesc": "Machine Learning Function Orchestrator — coordinates lifecycle, versioning and monitoring across every pipeline node.",
+    "sandbox": "Sandbox Environment",
+    "sandboxDesc": "Isolated environment for staged validation of model or policy changes before production promotion.",
+    "mappedDocs": "Mapped documents",
+    "nodeReadiness": "Node readiness",
+    "statusBreakdown": "Cell status breakdown"
+  },
+  "matrix": {
+    "title": "Readiness Matrix",
+    "subtitle": "13 readiness dimensions across the 7-node pipeline. Click any cell to open the evidence workbench.",
+    "legend": "Legend",
+    "dimension": "Dimension",
+    "rowScore": "Row score",
+    "weightedScore": "Weighted",
+    "workbenchTitle": "Evidence workbench",
+    "noEvidence": "No corpus evidence found",
+    "noEvidenceHint": "The system abstains rather than guess. This is a knowledge-base gap, not a judgement about the system.",
+    "nearestEvidence": "Nearest related evidence",
+    "fileGap": "File corpus gap",
+    "gapFiled": "Gap filed",
+    "citations": "Citations",
+    "rationale": "Rationale",
+    "quote": "Quoted text",
+    "overallScore": "Overall readiness score",
+    "band": "Band"
+  },
+  "corpus": {
+    "title": "Regulatory Corpus",
+    "subtitle": "Source documents underpinning every citation in the assessment.",
+    "coveragePanel": "Dimension coverage",
+    "provisions": "provisions",
+    "gap": "Gap",
+    "covered": "Covered",
+    "partial": "Partial"
+  },
+  "document": {
+    "title": "Source Document",
+    "loadingPdf": "Loading document…",
+    "citedPassage": "Cited passage",
+    "provisions": "Extracted provisions",
+    "back": "Back to corpus"
+  },
+  "gaps": {
+    "title": "Gap Register",
+    "subtitle": "Findings classified by ITU gap taxonomy: standards, policy, and implementation gaps.",
+    "total": "Total findings",
+    "remediation": "Remediation",
+    "severityExplained": "Why this severity"
+  },
+  "scenarios": {
+    "title": "Evaluation Scenarios",
+    "subtitle": "Illustrative operational scenarios showing how corpus policy translates into recommended action.",
+    "triggeredPolicies": "Triggered policies",
+    "recommendedActions": "Recommended actions"
+  }
+}

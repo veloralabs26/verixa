@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pdfplumber
+scikit-learn
+rank_bm25
+qdrant-client
+aiosqlite
+pydantic
+pytest
+httpx
+python-multipart
+numpy
+scipy
