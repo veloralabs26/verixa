@@ -1,5 +1,5 @@
 """
-The 4 seeded evaluation scenarios. Each step's "triggering policies" are
+The 5 seeded evaluation scenarios. Each step's "triggering policies" are
 retrieved live through RetrievalService (hybrid search), not hardcoded — the
 scenario definitions only supply the natural-language query that a real
 operator would have typed, plus the narrative and recommended actions.
@@ -149,6 +149,51 @@ SCENARIOS = [
                 "recommended_actions": [
                     "Evaluate the human-AI team, not just the model, before any forecasting claim is reinstated.",
                     "Bind the forecasting clearance to the specific model version and re-validate on every update.",
+                ],
+            },
+        ],
+    },
+    {
+        # This scenario shape — commercial exploitation of user data surfacing
+        # through a monitoring agency — was explicitly requested by the
+        # hackathon judges (mentoring deck 3, slide 4: targeted advertisements
+        # noticed by monitoring agencies), transposed here from the education
+        # example to this health use case.
+        "id": "targeted-ads-health-data",
+        "title": "Monitoring agency finds targeted ads driven by seizure data",
+        "title_ar": "جهة رقابية ترصد إعلانات موجّهة مبنية على بيانات النوبات",
+        "summary": "A national monitoring agency notices that users of the companion app are shown targeted "
+        "advertisements for seizure-related products — implying their sensitive health data is being "
+        "repurposed for commercial profiling beyond the consented clinical purpose.",
+        "steps": [
+            {
+                "what_happened": "The monitoring agency observes that app users receive targeted advertisements "
+                "for anti-seizure supplements and 'seizure-safe' products, correlated with their individual "
+                "forecast-risk profiles.",
+                "query": "sensitive personal data health data heightened protection lawful basis consent",
+                "recommended_actions": [
+                    "Suspend all advertising integrations in the companion app pending a data-flow audit.",
+                    "Verify the recorded lawful basis and consent scope covers only the clinical alerting purpose.",
+                ],
+            },
+            {
+                "what_happened": "The data-flow audit finds forecast-risk scores were shared with an analytics "
+                "SDK embedded in the inference-target app, without a documented classification review or user "
+                "notification.",
+                "query": "data classification sensitivity controls data subject rights informed access",
+                "recommended_actions": [
+                    "Remove the SDK, classify forecast-risk scores as sensitive health data, and apply matching controls.",
+                    "Notify affected data subjects and honour access/erasure requests as the data-subject-rights provisions require.",
+                ],
+            },
+            {
+                "what_happened": "Review of the vendor's generative summarisation feature shows ad-targeting "
+                "segments were derived from AI-generated summaries of seizure diaries, with no oversight of "
+                "those generated outputs.",
+                "query": "oversight of generated content generative outputs review accountability",
+                "recommended_actions": [
+                    "Bring generated-output derivation under the documented oversight process before re-enabling summaries.",
+                    "Assign named accountability for downstream uses of AI-generated content, and report the incident to the regulator of record.",
                 ],
             },
         ],
