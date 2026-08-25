@@ -300,6 +300,228 @@ CHECKS = [
         "rationale_met": "Model updates are validated in a sandbox before production rollout.",
         "rationale_unmet": "No sandbox validation is performed before rollout.",
     },
+    # ---- SDAIA PDPL Implementing Regulation -------------------------------
+    {
+        "document_id": "sdaia-pdpl-ir", "section": "Consent conditions",
+        "requires": ["consent_flow_implemented", "consent_withdrawal_supported"],
+        "rationale_met": "Consent is captured and can be withdrawn as easily as it was given.",
+        "rationale_unmet": "Consent capture or withdrawal is not implemented to the standard the Regulation requires.",
+    },
+    {
+        "document_id": "sdaia-pdpl-ir", "section": "Data protection impact assessment",
+        "requires": ["health_data_treated_as_sensitive", "fairness_assessment_conducted"],
+        "rationale_met": "Sensitive-data handling and an impact assessment covering affected groups are both in place.",
+        "rationale_unmet": "Health data is handled as sensitive, but no impact assessment covering effects on affected groups has been conducted.",
+    },
+    {
+        "document_id": "sdaia-pdpl-ir", "section": "Personal data breach management",
+        "requires": ["data_lifecycle_controls", "encryption_at_rest"],
+        "rationale_met": "Lifecycle controls and at-rest protection support breach detection and containment.",
+        "rationale_unmet": "Breach detection and containment controls are incomplete.",
+    },
+    {
+        "document_id": "sdaia-pdpl-ir", "section": "Records of processing activities",
+        "requires": ["dataset_metadata_documented", "data_classification_applied"],
+        "rationale_met": "Processing records are supported by documented dataset metadata and classification.",
+        "rationale_unmet": "Processing activities are not fully recorded.",
+    },
+    # ---- SDAIA AI Adoption Framework --------------------------------------
+    {
+        "document_id": "sdaia-ai-adoption", "section": "Organizational readiness assessment",
+        "requires": ["strategy_alignment_documented"],
+        "rationale_met": "Organizational readiness and strategy alignment are documented.",
+        "rationale_unmet": "No documented organizational readiness assessment precedes scaling.",
+    },
+    {
+        "document_id": "sdaia-ai-adoption", "section": "Governance of scaling",
+        "requires": ["change_control_pathway_documented", "strategy_alignment_documented"],
+        "rationale_met": "Scaling is governed by documented checkpoints with named accountability.",
+        "rationale_unmet": "Strategy alignment is documented, but there is no change-control pathway governing the move to production.",
+    },
+    {
+        "document_id": "sdaia-ai-adoption", "section": "Change impact on the workforce",
+        "requires": ["human_ai_team_evaluated"],
+        "rationale_met": "The effect on the clinicians whose work changes has been evaluated.",
+        "rationale_unmet": "The deployment's effect on the clinical workforce has not been evaluated.",
+    },
+    # ---- SDAIA National AI Risk Management Framework -----------------------
+    {
+        "document_id": "sdaia-ai-rmf", "section": "Risk identification and classification",
+        "requires": ["sandbox_validation_performed", "model_performance_reported"],
+        "rationale_met": "Risks are identified with supporting performance evidence and sandbox validation.",
+        "rationale_unmet": "Risk classification lacks the supporting evidence the framework expects.",
+    },
+    {
+        "document_id": "sdaia-ai-rmf", "section": "Ongoing risk monitoring",
+        "requires": ["post_market_surveillance_plan"],
+        "rationale_met": "Post-deployment monitoring provides the continuous risk view the framework requires.",
+        "rationale_unmet": "No post-deployment monitoring exists, so identified risks are assessed once and never revisited — a specific problem for a continuously-learning model.",
+    },
+    {
+        "document_id": "sdaia-ai-rmf", "section": "Reliability and robustness",
+        "requires": ["model_performance_reported", "calibration_reported"],
+        "rationale_met": "Performance and calibration evidence together demonstrate reliable behaviour.",
+        "rationale_unmet": "Headline performance is reported, but without calibration evidence reliability under operating conditions is unproven.",
+    },
+    {
+        "document_id": "sdaia-ai-rmf", "section": "Accountability for residual risk",
+        "requires": ["human_in_loop", "override_mechanism"],
+        "rationale_met": "Residual risk sits with an identified accountable clinician who can intervene.",
+        "rationale_unmet": "No accountable party is identified for residual risk.",
+    },
+    # ---- SDAIA AI Bias Reference Guide -------------------------------------
+    {
+        "document_id": "sdaia-bias-guide", "section": "Bias identification in datasets",
+        "requires": ["training_data_local_population", "subgroup_performance_reported"],
+        "rationale_met": "Dataset representativeness for the served population has been examined.",
+        "rationale_unmet": "The training data is not drawn from the Saudi target population and subgroup performance is unreported, so representational bias is undetected.",
+    },
+    {
+        "document_id": "sdaia-bias-guide", "section": "Bias mitigation and documentation",
+        "requires": ["fairness_assessment_conducted"],
+        "rationale_met": "Bias mitigation and its residual effect are documented.",
+        "rationale_unmet": "No fairness assessment has been conducted, so no mitigation is documented.",
+    },
+    # ---- NCA Cloud Cybersecurity Controls ----------------------------------
+    {
+        "document_id": "nca-ccc", "section": "Cloud tenant separation",
+        "requires": ["data_lifecycle_controls", "encryption_at_rest"],
+        "rationale_met": "Tenant data is separated and protected at rest.",
+        "rationale_unmet": "Tenant separation controls are incomplete.",
+    },
+    {
+        "document_id": "nca-ccc", "section": "Hosting location and data residency",
+        "requires": ["residency_region_configured"],
+        "rationale_met": "The hosting region for the regulated workload is configured and recorded.",
+        "rationale_unmet": "No hosting region is configured for the regulated workload.",
+    },
+    # ---- SDAIA National Strategy for Data & AI -----------------------------
+    {
+        "document_id": "sdaia-nsdai", "section": "National priority sectors",
+        "requires": ["strategy_alignment_documented"],
+        "rationale_met": "The deployment is documented against a national priority sector (health).",
+        "rationale_unmet": "No documented alignment to a national priority sector.",
+    },
+    {
+        "document_id": "sdaia-nsdai", "section": "Alignment of deployments to national objectives",
+        "requires": ["strategy_alignment_documented", "local_saudi_validation"],
+        "rationale_met": "Alignment to national objectives is documented and locally evidenced.",
+        "rationale_unmet": "Strategy alignment is asserted on paper, but without local Saudi validation the deployment cannot evidence contribution to national objectives.",
+    },
+    # ---- Saudi Health Council IS0303 ---------------------------------------
+    {
+        "document_id": "shc-is0303", "section": "Patient consent for information exchange",
+        "requires": ["consent_flow_implemented"],
+        "rationale_met": "A recorded consent basis exists for exchanging patient health information.",
+        "rationale_unmet": "No recorded consent basis governs exchange of patient health information.",
+    },
+    {
+        "document_id": "shc-is0303", "section": "Authorised access to exchanged records",
+        "requires": ["data_classification_applied", "data_lifecycle_controls"],
+        "rationale_met": "Access to exchanged records is restricted and auditable.",
+        "rationale_unmet": "Access controls over exchanged records are incomplete.",
+    },
+    {
+        "document_id": "shc-is0303", "section": "Regional applicability of exchange rules",
+        "requires": ["residency_region_configured", "local_saudi_validation"],
+        "rationale_met": "The deployment follows the national exchange policy set within the Kingdom.",
+        "rationale_unmet": "Residency is configured, but without local validation the deployment has not been shown to operate under the national exchange policy set.",
+    },
+    # ---- Saudi Health Council IS0102 ---------------------------------------
+    {
+        "document_id": "shc-is0102", "section": "Standardised document sharing",
+        "requires": ["dataset_metadata_documented"],
+        "rationale_met": "Shared clinical documents carry the documented structure receiving systems need.",
+        "rationale_unmet": "Shared documents do not conform to the specified interoperability profiles.",
+    },
+    {
+        "document_id": "shc-is0102", "section": "Interoperable integration into care workflows",
+        "requires": ["explanation_provided_to_clinician", "human_in_loop"],
+        "rationale_met": "Output integrates into the clinician's existing workflow rather than a separate path.",
+        "rationale_unmet": "Output does not integrate into the receiving clinician's workflow.",
+    },
+    # ---- WHO Regulatory considerations -------------------------------------
+    {
+        "document_id": "who-regulatory-ai", "section": "Intended use and lifecycle oversight",
+        "requires": ["regulatory_clearance_held", "post_market_surveillance_plan"],
+        "rationale_met": "Oversight is anchored to the stated intended use and maintained after approval.",
+        "rationale_unmet": "Clearance exists, but oversight stops at approval — no lifecycle monitoring is in place for an adaptive system.",
+    },
+    {
+        "document_id": "who-regulatory-ai", "section": "Human oversight of clinical AI",
+        "requires": ["human_in_loop", "override_mechanism"],
+        "rationale_met": "Human oversight arrangements are specified, including who intervenes and how.",
+        "rationale_unmet": "Human oversight arrangements are not specified for clinical decisions.",
+    },
+    {
+        "document_id": "who-regulatory-ai", "section": "Post-deployment performance evidence",
+        "requires": ["post_market_surveillance_plan"],
+        "rationale_met": "Continued-performance evidence is collected and available to regulators.",
+        "rationale_unmet": "No continued-performance evidence is collected after deployment.",
+    },
+    # ---- FUTURE-AI ----------------------------------------------------------
+    {
+        "document_id": "future-ai", "section": "Universality across settings",
+        "requires": ["local_saudi_validation", "training_data_local_population"],
+        "rationale_met": "Generalisability beyond the development setting has been evaluated.",
+        "rationale_unmet": "The model has not been evaluated outside its development setting or population.",
+    },
+    {
+        "document_id": "future-ai", "section": "Traceability of AI outputs",
+        "requires": ["change_control_pathway_documented", "model_performance_reported"],
+        "rationale_met": "Outputs are traceable to the model version and inputs that produced them.",
+        "rationale_unmet": "Performance is reported, but without version control an output cannot be traced to the model that produced it — acute for a continuously-learning model.",
+    },
+    {
+        "document_id": "future-ai", "section": "Usability for the intended clinical user",
+        "requires": ["explanation_provided_to_clinician", "human_ai_team_evaluated"],
+        "rationale_met": "The clinician-facing interface has been evaluated with its intended users.",
+        "rationale_unmet": "An explanation is shown to clinicians, but the interface has never been evaluated with them.",
+    },
+    {
+        "document_id": "future-ai", "section": "Human agency in AI-supported care",
+        "requires": ["override_mechanism", "human_in_loop"],
+        "rationale_met": "Clinicians retain agency to act against the model output.",
+        "rationale_unmet": "Clinicians cannot act contrary to the model output without penalty.",
+    },
+    # ---- PROBAST+AI ---------------------------------------------------------
+    {
+        "document_id": "probast-ai", "section": "Participant and data source appraisal",
+        "requires": ["training_data_local_population"],
+        "rationale_met": "Data sources match the intended target population.",
+        "rationale_unmet": "The data source population differs from the intended Saudi target population.",
+    },
+    {
+        "document_id": "probast-ai", "section": "Analysis and overfitting appraisal",
+        "requires": ["calibration_reported", "model_performance_reported"],
+        "rationale_met": "Development analysis includes calibration and validation adequacy.",
+        "rationale_unmet": "Discrimination is reported without calibration, leaving overfitting unappraised.",
+    },
+    {
+        "document_id": "probast-ai", "section": "Applicability to the deployment question",
+        "equal": [["cleared_indication", "marketed_claim"]],
+        "rationale_met": "The development question matches the deployment question.",
+        "rationale_unmet": "The model was developed and cleared for detection but is deployed against a forecasting question — a direct applicability failure.",
+    },
+    # ---- DECIDE-AI ----------------------------------------------------------
+    {
+        "document_id": "decide-ai", "section": "Reporting human factors in early evaluation",
+        "requires": ["human_ai_team_evaluated"],
+        "rationale_met": "Clinician interaction with the system has been evaluated and reported.",
+        "rationale_unmet": "No human-factors evaluation has been reported for the clinician-system interaction.",
+    },
+    {
+        "document_id": "decide-ai", "section": "Reporting safety and error analysis",
+        "requires": ["post_market_surveillance_plan", "subgroup_performance_reported"],
+        "rationale_met": "Failure modes and near-misses are captured and reported.",
+        "rationale_unmet": "No mechanism captures failure modes or near-misses, so only aggregate accuracy is available.",
+    },
+    {
+        "document_id": "decide-ai", "section": "Reporting implementation context",
+        "requires": ["explanation_provided_to_clinician"],
+        "rationale_met": "The workflow position and user-facing context of the deployment are documented.",
+        "rationale_unmet": "The implementation context of the deployment is not documented.",
+    },
 ]
 
 # Per-workspace dimension weights (the ITU 0-1 weighting mechanism).

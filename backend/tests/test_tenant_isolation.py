@@ -7,6 +7,12 @@ hybrid search endpoint and the structured dimension/node lookup used by the
 assessment engine.
 """
 from app.state import retrieval_service
+from app.seed.corpus import DOCUMENTS
+
+# Derived, not hardcoded: the corpus grows, and a literal count here would
+# make this isolation test fail for a reason that has nothing to do with
+# isolation.
+EXPECTED_VICTIM_CHUNKS = sum(len(d["provisions"]) for d in DOCUMENTS)
 
 INTRUDER_WORKSPACE = "intruder-workspace"
 VICTIM_WORKSPACE = "ksa-health"
@@ -84,4 +90,4 @@ def test_workspace_count_excludes_intruder(client):
     assert intruder_count >= 1
     total_after = retrieval_service._client.count(collection_name="chunks").count
     assert victim_count + intruder_count <= total_after
-    assert victim_count == 34  # unaffected by the plant
+    assert victim_count == EXPECTED_VICTIM_CHUNKS  # unaffected by the plant

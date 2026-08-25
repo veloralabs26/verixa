@@ -379,6 +379,302 @@ DOCUMENTS = [
              ["ai-inclusion"], ["M"]),
         ],
     },
+    {
+        "id": "sdaia-pdpl-ir",
+        "authority": "SDAIA",
+        "title": "The Implementing Regulation of the Personal Data Protection Law",
+        "title_ar": "اللائحة التنفيذية لنظام حماية البيانات الشخصية",
+        "publisher": "Saudi Data and AI Authority",
+        "year": 2023,
+        "language": "en",
+        "url": "https://sdaia.gov.sa/",
+        "doc_type": "Regulation",
+        "provisions": [
+            ("Consent conditions",
+             "Where processing relies on consent, the consent must be freely given, specific, and "
+             "informed, and the data subject must be able to withdraw it as easily as it was given.",
+             ["ai-policies", "granular-priorities"], ["SRC", "SINK"]),
+            ("Data protection impact assessment",
+             "A data protection impact assessment is required for processing likely to result in a high "
+             "risk to data subjects, including processing of sensitive data at scale.",
+             ["ai-policies", "contextualization"], ["SRC", "M"]),
+            ("Personal data breach management",
+             "Controllers must maintain procedures for detecting, recording, and notifying personal data "
+             "breaches within the periods the Regulation prescribes.",
+             ["ai-policies", "digital-infrastructure"], ["D"]),
+            ("Records of processing activities",
+             "Controllers must maintain records of processing activities describing purposes, categories "
+             "of data, recipients, and retention periods.",
+             ["data-model-marketplace", "ai-policies"], ["C", "D"]),
+        ],
+    },
+    {
+        "id": "sdaia-ai-adoption",
+        "authority": "SDAIA",
+        "title": "AI Adoption Framework",
+        "title_ar": "إطار تبنّي الذكاء الاصطناعي",
+        "publisher": "Saudi Data and AI Authority",
+        "year": 2023,
+        "language": "en",
+        "url": "https://sdaia.gov.sa/",
+        "doc_type": "Framework",
+        "provisions": [
+            ("Organizational readiness assessment",
+             "Entities adopting AI should assess organizational readiness across strategy, data, talent, "
+             "and governance before scaling a deployment beyond pilot.",
+             ["strategy-alignment", "contextualization"], ["M"]),
+            ("Governance of scaling",
+             "Scaling an AI deployment should be governed by defined checkpoints, with documented "
+             "accountability for the decision to move from pilot to production.",
+             ["workflow-integration", "ai-policies"], ["M", "D"]),
+            ("Change impact on the workforce",
+             "Adoption planning should address the effect of the deployed system on the people whose "
+             "work it changes, including training and role redefinition.",
+             ["human-impacts", "digital-infrastructure"], ["P", "SINK"]),
+        ],
+    },
+    {
+        "id": "sdaia-ai-rmf",
+        "authority": "SDAIA",
+        "title": "National Artificial Intelligence Risk Management Framework",
+        "title_ar": "الإطار الوطني لإدارة مخاطر الذكاء الاصطناعي",
+        "publisher": "Saudi Data and AI Authority",
+        "year": 2026,
+        "language": "en",
+        "url": "https://sdaia.gov.sa/",
+        "doc_type": "Framework",
+        "provisions": [
+            ("Risk identification and classification",
+             "AI risks should be identified and classified by likelihood and impact across the system "
+             "lifecycle, with high-impact uses subject to enhanced controls.",
+             ["ai-policies", "granular-priorities"], ["M", "P"]),
+            ("Ongoing risk monitoring",
+             "Identified risks require continuous monitoring after deployment, not a one-time "
+             "assessment, with defined triggers for re-assessment.",
+             ["workflow-integration", "ai-policies"], ["M", "D"]),
+            ("Reliability and robustness",
+             "Systems should demonstrate reliable behaviour under expected operating conditions, "
+             "including degraded inputs and edge cases.",
+             ["collaboration-with-ai", "strategy-alignment"], ["M"]),
+            ("Accountability for residual risk",
+             "Residual risk accepted after treatment must be recorded and owned by an identified "
+             "accountable party.",
+             ["human-impacts", "ai-policies"], ["P"]),
+        ],
+    },
+    {
+        "id": "sdaia-bias-guide",
+        "authority": "SDAIA",
+        "title": "AI Bias Reference Guide",
+        "title_ar": "الدليل المرجعي للتحيّز في الذكاء الاصطناعي",
+        "publisher": "Saudi Data and AI Authority",
+        "year": 2023,
+        "language": "en",
+        "url": "https://sdaia.gov.sa/",
+        "doc_type": "Guidance",
+        "provisions": [
+            ("Bias identification in datasets",
+             "Datasets should be examined for representational and measurement bias relative to the "
+             "population the system will serve.",
+             ["data-model-marketplace", "contextualization"], ["SRC", "PP"]),
+            ("Bias mitigation and documentation",
+             "Where bias is identified, the mitigation applied and its residual effect should be "
+             "documented rather than left implicit.",
+             ["ai-policies", "contextualization"], ["M"]),
+        ],
+    },
+    {
+        "id": "nca-ccc",
+        "authority": "NCA",
+        "title": "Cloud Cybersecurity Controls (CCC-2:2024)",
+        "title_ar": "ضوابط الأمن السيبراني للحوسبة السحابية",
+        "publisher": "National Cybersecurity Authority",
+        "year": 2024,
+        "language": "en",
+        "url": "https://nca.gov.sa/",
+        "doc_type": "Controls",
+        "provisions": [
+            ("Cloud tenant separation",
+             "Cloud-hosted services must enforce separation between tenants so that one tenant's data "
+             "cannot be reached from another tenant's context.",
+             ["digital-infrastructure", "ai-policies"], ["D"]),
+            ("Hosting location and data residency",
+             "The hosting region for regulated workloads must be defined and controlled, with cloud "
+             "processing locations recorded.",
+             ["digital-infrastructure"], ["C", "D"]),
+        ],
+    },
+    {
+        "id": "sdaia-nsdai",
+        "authority": "SDAIA",
+        "title": "National Strategy for Data & AI (NSDAI)",
+        "title_ar": "الاستراتيجية الوطنية للبيانات والذكاء الاصطناعي",
+        "publisher": "Saudi Data and AI Authority",
+        "year": 2020,
+        "language": "en",
+        "url": "https://sdaia.gov.sa/",
+        "doc_type": "Strategy",
+        "provisions": [
+            ("National priority sectors",
+             "Health is identified among the priority sectors for AI deployment, with national ambition "
+             "expressed in terms of measurable capability targets.",
+             ["strategy-alignment", "contextualization"], ["M"]),
+            ("Alignment of deployments to national objectives",
+             "Individual AI deployments are expected to demonstrate alignment with the national data and "
+             "AI objectives rather than existing in isolation.",
+             ["strategy-alignment", "granular-priorities"], ["M", "SINK"]),
+        ],
+    },
+    {
+        "id": "shc-is0303",
+        "authority": "Saudi Health Council / NHIC",
+        "title": "IS0303 — Saudi Health Information Exchange Policies, Version 1.0",
+        "title_ar": "سياسات تبادل المعلومات الصحية السعودية",
+        "publisher": "Saudi Health Council / National Health Information Center",
+        "year": 2021,
+        "language": "en",
+        "url": "https://nhic.gov.sa/",
+        "doc_type": "Policy",
+        "provisions": [
+            ("Patient consent for information exchange",
+             "Exchange of a patient's health information between entities requires a recorded consent "
+             "basis consistent with national health information exchange policy.",
+             ["ai-policies", "granular-priorities"], ["SRC", "D"]),
+            ("Authorised access to exchanged records",
+             "Access to exchanged health records must be limited to authorised participants with a "
+             "legitimate care relationship, and access must be auditable.",
+             ["ai-policies", "digital-infrastructure"], ["C", "D"]),
+            ("Regional applicability of exchange rules",
+             "Health information exchange within the Kingdom follows the national policy set rather "
+             "than entity-specific arrangements.",
+             ["contextualization"], ["D"]),
+        ],
+    },
+    {
+        "id": "shc-is0102",
+        "authority": "Saudi Health Council / NHIC",
+        "title": "IS0102 — Saudi eHealth Document Sharing Interoperability Specification, Version 1.0",
+        "title_ar": "مواصفة قابلية التشغيل البيني لمشاركة الوثائق الصحية",
+        "publisher": "Saudi Health Council / National Health Information Center",
+        "year": 2021,
+        "language": "en",
+        "url": "https://nhic.gov.sa/",
+        "doc_type": "Specification",
+        "provisions": [
+            ("Standardised document sharing",
+             "Clinical documents shared between systems should conform to the specified interoperability "
+             "profiles so that receiving systems can consume them without bespoke integration.",
+             ["workflow-integration", "digital-infrastructure"], ["D", "SINK"]),
+            ("Interoperable integration into care workflows",
+             "Shared documents are expected to integrate into the receiving clinician's workflow rather "
+             "than requiring a separate access path.",
+             ["workflow-integration", "strategy-alignment"], ["SINK"]),
+        ],
+    },
+    {
+        "id": "who-regulatory-ai",
+        "authority": "WHO",
+        "title": "Regulatory considerations on artificial intelligence for health",
+        "title_ar": "اعتبارات تنظيمية للذكاء الاصطناعي في الصحة",
+        "publisher": "World Health Organization",
+        "year": 2023,
+        "language": "en",
+        "url": "https://www.who.int/publications/i/item/9789240078871",
+        "doc_type": "Guidance",
+        "provisions": [
+            ("Intended use and lifecycle oversight",
+             "Regulatory oversight of health AI should be anchored to a clearly stated intended use and "
+             "maintained across the system lifecycle, not only at approval.",
+             ["workflow-integration", "human-impacts"], ["M", "D"]),
+            ("Human oversight of clinical AI",
+             "Arrangements for human oversight should be specified for AI informing clinical decisions, "
+             "including who intervenes and on what basis.",
+             ["collaboration-with-ai", "human-impacts"], ["P"]),
+            ("Post-deployment performance evidence",
+             "Evidence of continued performance after deployment should be collected and available to "
+             "regulators, particularly for adaptive systems.",
+             ["workflow-integration"], ["D"]),
+        ],
+    },
+    {
+        "id": "future-ai",
+        "authority": "BMJ / FUTURE-AI Consortium",
+        "title": "FUTURE-AI: international consensus guideline for trustworthy and deployable AI in healthcare",
+        "title_ar": "إرشادات توافقية دولية للذكاء الاصطناعي الجدير بالثقة في الرعاية الصحية",
+        "publisher": "The BMJ",
+        "year": 2025,
+        "language": "en",
+        "url": "https://www.bmj.com/content/388/bmj-2024-081554",
+        "doc_type": "Guideline",
+        "provisions": [
+            ("Universality across settings",
+             "Clinical AI should be evaluated for generalisability beyond its development setting, "
+             "including different populations and acquisition conditions.",
+             ["contextualization", "workflow-integration"], ["M"]),
+            ("Traceability of AI outputs",
+             "Deployed systems should provide traceability from an output back to the model version and "
+             "inputs that produced it.",
+             ["human-interface", "workflow-integration"], ["D", "SINK"]),
+            ("Usability for the intended clinical user",
+             "The interface presenting AI output should be evaluated with the clinicians who will use "
+             "it, not assumed usable.",
+             ["human-interface", "collaboration-with-ai"], ["SINK"]),
+            ("Human agency in AI-supported care",
+             "Deployment should preserve the clinician's agency to act contrary to the model output "
+             "without procedural penalty.",
+             ["human-impacts", "collaboration-with-ai"], ["P"]),
+        ],
+    },
+    {
+        "id": "probast-ai",
+        "authority": "BMJ",
+        "title": "PROBAST+AI — tool for assessing risk of bias and applicability of prediction model studies",
+        "title_ar": "أداة تقييم مخاطر التحيّز وقابلية التطبيق لدراسات نماذج التنبؤ",
+        "publisher": "The BMJ",
+        "year": 2025,
+        "language": "en",
+        "url": "https://www.bmj.com/content/388/bmj-2024-082505",
+        "doc_type": "Appraisal tool",
+        "provisions": [
+            ("Participant and data source appraisal",
+             "Assessment of a prediction model should examine whether the data sources and participants "
+             "match the intended target population.",
+             ["data-model-marketplace", "contextualization"], ["SRC"]),
+            ("Analysis and overfitting appraisal",
+             "Model development should be appraised for overfitting, appropriate handling of missing "
+             "data, and adequacy of validation.",
+             ["ai-policies", "data-model-marketplace"], ["M"]),
+            ("Applicability to the deployment question",
+             "A model at low risk of bias may still be inapplicable if its development question differs "
+             "from the deployment question.",
+             ["contextualization", "ai-policies"], ["M"]),
+        ],
+    },
+    {
+        "id": "decide-ai",
+        "authority": "Nature Medicine",
+        "title": "DECIDE-AI — reporting guideline for early-stage clinical evaluation of AI decision support systems",
+        "title_ar": "إرشادات الإبلاغ للتقييم السريري المبكر لأنظمة دعم القرار",
+        "publisher": "Nature Medicine",
+        "year": 2022,
+        "language": "en",
+        "url": "https://www.nature.com/articles/s41591-022-01772-9",
+        "doc_type": "Reporting guideline",
+        "provisions": [
+            ("Reporting human factors in early evaluation",
+             "Early-stage clinical evaluation should report human factors: how clinicians interacted "
+             "with the system and how that shaped decisions.",
+             ["human-interface", "collaboration-with-ai"], ["P", "SINK"]),
+            ("Reporting safety and error analysis",
+             "Evaluation should report observed failure modes and near-misses, not only aggregate "
+             "accuracy.",
+             ["human-impacts", "ai-policies"], ["M", "P"]),
+            ("Reporting implementation context",
+             "The care setting, workflow position, and user training accompanying the evaluation should "
+             "be reported so results can be interpreted.",
+             ["workflow-integration"], ["D"]),
+        ],
+    },
 ]
 
 
