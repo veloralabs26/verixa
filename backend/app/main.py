@@ -1,6 +1,7 @@
 """VERIXA FastAPI application entrypoint."""
 from __future__ import annotations
 
+import os
 from contextlib import asynccontextmanager
 
 from fastapi import APIRouter, FastAPI
@@ -40,9 +41,11 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+cors_origins = os.environ.get("VERIXA_CORS_ORIGINS", "http://localhost:3000").split(",")
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=cors_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
