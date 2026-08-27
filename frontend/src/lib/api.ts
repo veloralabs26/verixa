@@ -12,6 +12,8 @@ import type {
   WeightsResponse,
 } from "./types";
 
+const BACKEND_URL = process.env.BACKEND_URL ?? "http://localhost:8000";
+
 const WORKSPACE = "ksa-health";
 const SYSTEM = "wearable-seizure-forecast";
 const ASSESSMENT = "main";
@@ -19,7 +21,7 @@ const ASSESSMENT = "main";
 function base(): string {
   if (typeof window === "undefined") {
     // Server-side: call backend directly to avoid an extra hop.
-    return "http://localhost:8000/api";
+    return `${BACKEND_URL}/api`;
   }
   return "/api/proxy";
 }
